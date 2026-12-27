@@ -1,0 +1,4 @@
+fastapi>=0.110
+curl_cffi>=0.10
+lxml>=5.0
+trafilatura>=1.12
